@@ -44,4 +44,4 @@ Sito istituzionale:
 https://comune.cerignola.fg.it/
 
 Per informazioni relative al servizio di Trasporto Pubblico Locale:
-https://www.busmiccolis.it/tpl-cerignola/
+[https://comune.cerignola.fg.it/servizio-trasporto-urbano-nuovi-orari/](https://comune.cerignola.fg.it/servizio-trasporto-urbano-nuovi-orari/)
